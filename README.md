@@ -1,2 +1,2 @@
-# Constraint-Based-2D-Grid-Navigation-for-AUV-Inspired-by-N-Queens-
-This project explores constraint-based approaches for autonomous underwater vehicle (AUV) navigation in a 2D grid environment with obstacle avoidance.  The classical N-Queens problem is used as a baseline model to understand spatial constraints and safe placement strategies, which are then adapted to path planning in underwater maps.
+# a-star-auv-path-planning
+This implementation simulates constrained navigation in grid-based environments and serves as a simplified model for AUV path planning in obstacle-rich underwater terrains.
